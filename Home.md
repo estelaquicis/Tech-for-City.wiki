@@ -48,4 +48,4 @@
 
 ## 📸 Evidència de l'activitat de Brainstorming
 
-<img width="4284" height="5712" alt="BrainstormingGrupal_EstelaHannahXinhui" src="https://github.com/user-attachments/assets/a9d44592-aae3-4b99-aba4-e198502428ec" />
+<img width="600" alt="BrainstormingGrupal_EstelaHannahXinhui" src="https://github.com/user-attachments/assets/a9d44592-aae3-4b99-aba4-e198502428ec" />
